@@ -146,7 +146,8 @@ fetchTodo();
 addBtn.addEventListener("click", async () => {
   const title = document.getElementById("title").value;
   const description = document.getElementById("des").value;
-  const dueDate = document.getElementById("duedate").value;
+  const dueDateRaw = document.getElementById("duedate").value;
+  const dueDate = dueDateRaw ? new Date(dueDateRaw).toISOString() : null;
   const data = { title, description, category: "education", dueDate };
 
   const response = await fetch(`${BASEURL}/addTodo`, {
@@ -158,7 +159,7 @@ addBtn.addEventListener("click", async () => {
   });
 
   const result = await response.json();
-  fatchTodo();
+  fetchTodo();
 
   console.log(result);
 });
