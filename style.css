@@ -113,40 +113,109 @@ body {
 /* 3. Input Box Styling */
 .input-container {
     display: flex;
-    align-items: center;
-    padding: 10px 20px;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 20px 14px;
     background-color: #ffffff;
     border-top: 1px solid #f0f0f0;
 }
 
 .task-input {
-    flex: 1; /* Poori bachi hui jagah input box le lega */
+    width: 100%;
+    box-sizing: border-box;
     border: none;
-    outline: none; /* Click karne par black border nahi aayegi */
+    outline: none;
     font-size: 16px;
     color: #333333;
-    padding: 10px 0;
+    padding: 8px 0;
+    background: transparent;
+}
+
+.task-input--sub {
+    font-size: 14px;
+    color: #666666;
+    padding: 4px 0;
 }
 
 .task-input::placeholder {
-    color: #cccccc; /*  "I want to..." */
+    color: #cccccc;
+}
+
+/* Row holding the date picker + add button */
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+/* Date picker pill */
+.date-field {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background-color: #f4f5f7;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.date-field:hover {
+    background-color: #ebedf0;
+}
+
+.date-icon {
+    font-size: 14px;
+    line-height: 1;
+}
+
+.date-input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #333333;
+    font-family: inherit;
+    padding: 0;
+    min-width: 0;
+}
+
+/* Hide default calendar icon since we render our own */
+.date-input::-webkit-calendar-picker-indicator {
+    opacity: 0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
 }
 
 /* Blue Plus (+) Button */
 .add-btn {
-    width: 36px;
-    height: 36px;
-    background-color: #007aff; /* Blue color */
+    margin-left: auto;
+    width: 40px;
+    height: 40px;
+    background-color: #007aff;
     color: white;
     border: none;
-    border-radius: 50%; /* Perfect round button */
-    font-size: 20px;
-    font-weight: bold;
+    border-radius: 50%;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1;
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    box-shadow: 0 2px 5px rgba(0, 122, 255, 0.2);
+    box-shadow: 0 2px 6px rgba(0, 122, 255, 0.25);
+    transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.add-btn:hover {
+    box-shadow: 0 3px 10px rgba(0, 122, 255, 0.35);
+}
+
+.add-btn:active {
+    transform: scale(0.95);
 }
 
 

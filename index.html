@@ -39,17 +39,21 @@
         />
         <input
           type="text"
-          placeholder="I want to..."
-          class="task-input"
+          placeholder="Add a note (optional)"
+          class="task-input task-input--sub"
           id="des"
         />
-        <input
-          type="datetime-local"
-          placeholder="I want to..."
-          class="task-input"
-          id="duedate"
-        />
-        <button class="add-btn">+</button>
+        <div class="input-row">
+          <label class="date-field" for="duedate">
+            <span class="date-icon">📅</span>
+            <input
+              type="datetime-local"
+              class="date-input"
+              id="duedate"
+            />
+          </label>
+          <button class="add-btn" aria-label="Add task">+</button>
+        </div>
       </div>
 
       <!-- 2. Bottom Navigation Menu -->
