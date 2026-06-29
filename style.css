@@ -1,0 +1,189 @@
+/* Pure page ki default settings ko reset karne ke liye */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #fcfcfc; 
+}
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:15px 20px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+   
+/* Center Title Styling */
+.header-title{
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* Right Side Icons Box */
+.header-right{
+    display: flex;
+    gap: 15px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Left Side Grid Icon (6 dots banana) */
+.grid-icon {
+    display: grid;
+    grid-template-columns: repeat(3, 4px); /* 3 columns banenge 4px ke */
+    gap: 3px;                              /* Dots ke beech ka gap */
+    cursor: pointer;
+}
+
+/* Grid ke andar ke 6 points ka (dots) banana */
+.grid-icon span {
+    width: 4px;
+    height: 4px;
+    background-color: #333333;
+    border-radius: 50%;                    /* Isse square dot gol ban jayega */
+}
+/* Tasks Container Framework */
+.tasks-container {
+    padding: 20px;
+}
+
+/* Section Title (Today, Tomorrow etc.) */
+.section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #999999; 
+    text-transform: uppercase; /* Taaki capital me dikhe */
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+/* Task List Wrapping Box */
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Har task ke beech ki doori */
+}
+
+/* Individual Task Row */
+.task-item {
+    display: flex;
+    align-items: center; 
+    gap: 12px; 
+}
+
+/* Round Checkbox Styling */
+.checkbox {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #cccccc; /* Gole ki border */
+    border-radius: 50%;        /* Isse gola perfectly round banega */
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+/* Task Text Styling */
+.task-text {
+    font-size: 15px;
+    color: #333333;
+    font-weight: 500;
+}
+
+
+/* 1. Sections ke beech ka gap thik karne ke liye */
+.task-section {
+    margin-bottom: 25px; /* Har bade section (Today, Tomorrow) ke beech gap */
+}
+
+/* 2. Bottom Footer Area (Input Box aur Navigation dono ko chipka kar rakhne ke liye) */
+.app-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.03); /* Upar ki taraf halki shadow */
+    z-index: 100;
+}
+
+
+/* 3. Input Box Styling */
+.input-container {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    border-top: 1px solid #f0f0f0;
+}
+
+.task-input {
+    flex: 1; /* Poori bachi hui jagah input box le lega */
+    border: none;
+    outline: none; /* Click karne par black border nahi aayegi */
+    font-size: 16px;
+    color: #333333;
+    padding: 10px 0;
+}
+
+.task-input::placeholder {
+    color: #cccccc; /*  "I want to..." */
+}
+
+/* Blue Plus (+) Button */
+.add-btn {
+    width: 36px;
+    height: 36px;
+    background-color: #007aff; /* Blue color */
+    color: white;
+    border: none;
+    border-radius: 50%; /* Perfect round button */
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 122, 255, 0.2);
+}
+
+
+/* 4. Bottom Navigation Menu Styling */
+.bottom-nav {
+    display: flex;
+    justify-content: space-around; /* Teeno options barabar doori par rahenge */
+    align-items: center;
+    padding: 10px 0;
+    border-top: 1px solid #f5f5f5;
+    background-color: #fafafa;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column; /* Icon upar aur text neeche dikhega */
+    align-items: center;
+    gap: 4px;
+    color: #bbbbbb; 
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Jo menu option active (selected) hai uske liye blue color */
+.nav-item.active {
+    color: #007aff; 
+}
+
+.nav-icon {
+    font-size: 18px;
+}
+
+
+/* 5. Content ke peeche bottom menu na baje, isliye main area me space chodna */
+main.tasks-container {
+    padding-bottom: 130px; /* Isse aapke tasks bottom bar ke peeche nahi chupenge */
+}
+
+

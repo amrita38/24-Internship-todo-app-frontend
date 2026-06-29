@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo-app</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-left">
+        <div class="grid-icon">
+          <span></span><span></span><span></span> <span></span><span></span
+          ><span></span>
+        </div>
+      </div>
+
+      <!-- center main title ke liye -->
+      <h1 class="header-title">ALL TASKS</h1>
+      <!-- right side: icon -->
+      <div class="header-right">
+        <span class="icon-book">📖</span>
+        <span class="icon-dots">•••</span>
+      </div>
+    </header>
+
+    <!-- Tasks Container -->
+    <main class="tasks-container" id="task-container"></main>
+
+    <!-- Bottom Area Container (Input Box aur Menu dono ke liye) -->
+    <footer class="app-footer">
+      <!-- 1. Input Box Area -->
+      <div class="input-container">
+        <input
+          type="text"
+          placeholder="I want to..."
+          class="task-input"
+          id="title"
+        />
+        <input
+          type="text"
+          placeholder="I want to..."
+          class="task-input"
+          id="des"
+        />
+        <input
+          type="datetime-local"
+          placeholder="I want to..."
+          class="task-input"
+          id="duedate"
+        />
+        <button class="add-btn">+</button>
+      </div>
+
+      <!-- 2. Bottom Navigation Menu -->
+      <nav class="bottom-nav">
+        <div class="nav-item active">
+          <span class="nav-icon">📋</span>
+          <span class="nav-text">Tasks</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">📅</span>
+          <span class="nav-text">Calendar</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">⚙️</span>
+          <span class="nav-text">Settings</span>
+        </div>
+      </nav>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
